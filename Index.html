@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semáforo Canino — Guía rápida de alimentos y riesgos para tu perro</title>
+  <meta name="description" content="Identifica en 3 segundos qué puede comer tu perro, qué hacer si comió algo peligroso y cuándo contactar al veterinario.">
+  <meta property="og:title" content="Semáforo Canino App">
+  <meta property="og:description" content="Deja de entrar en pánico cuando tu perro come algo raro. Consulta riesgos al instante desde tu celular.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2734753676980937');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2734753676980937&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #fff7ed;
+      color: #431407;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HERO */
+    .hero {
+      background: radial-gradient(ellipse 80% 55% at 70% 15%, rgba(251, 146, 60, 0.25) 0%, transparent 100%), #431407;
+      color: #fff7ed;
+      padding: 36px 20px 48px;
+      text-align: center;
+      border-bottom-left-radius: 28px;
+      border-bottom-right-radius: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(251, 146, 60, 0.2);
+      border: 1px solid rgba(251, 146, 60, 0.45);
+      color: #fed7aa;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 5.5vw, 40px);
+      font-weight: 900;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      color: #fb923c;
+    }
+    .hero-sub {
+      margin: 0 auto 24px;
+      max-width: 580px;
+      font-size: clamp(15px, 3.6vw, 18px);
+      color: #ffedd5;
+      opacity: 0.95;
+    }
+
+    /* VIDEO DEMO */
+    .phone-frame {
+      max-width: 270px;
+      margin: 0 auto 26px;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 5px solid #1f2937;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
+      background: #ffffff;
+    }
+    .phone-frame video {
+      width: 100%;
+      display: block;
+    }
+
+    /* CTA BUTTON */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 440px;
+      background: #16a34a;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 17px 24px;
+      border-radius: 14px;
+      box-shadow: 0 6px 0 #15803d, 0 14px 26px rgba(0, 0, 0, 0.22);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn-cta:hover {
+      background: #15803d;
+      transform: translateY(-2px);
+    }
+    .btn-cta:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #15803d;
+    }
+    .trust-micro {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: #fed7aa;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 40px 0;
+    }
+    .section-title {
+      text-align: center;
+      font-size: clamp(22px, 4.5vw, 30px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .section-desc {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 28px;
+      color: #7c2d12;
+      font-size: 15.5px;
+    }
+
+    /* TRAFFIC LIGHT CARDS */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px;
+      border: 1px solid #fed7aa;
+      box-shadow: 0 6px 18px rgba(67, 20, 7, 0.05);
+    }
+    .dot {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .dot-green { background: #22c55e; }
+    .dot-yellow { background: #eab308; }
+    .dot-red { background: #ef4444; }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #57534e;
+    }
+
+    /* COMPARISON / WHY NOT GOOGLE */
+    .problem-box {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 26px 24px;
+      border: 1px solid #fed7aa;
+    }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 14px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+    }
+    .check-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #15803d;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    /* OFFER CARD */
+    .offer-wrapper {
+      padding-bottom: 56px;
+    }
+    .offer-card {
+      background: #ffffff;
+      border: 2px solid #fb923c;
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(67, 20, 7, 0.1);
+    }
+    .offer-tag {
+      display: inline-block;
+      background: #ffedd5;
+      color: #c2410c;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .price-old {
+      font-size: 15px;
+      color: #78716c;
+      text-decoration: line-through;
+      margin-bottom: 2px;
+    }
+    .price-main {
+      font-size: 46px;
+      font-weight: 900;
+      color: #431407;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin: 4px 0 6px;
+    }
+    .price-main small {
+      font-size: 18px;
+      font-weight: 700;
+      color: #7c2d12;
+    }
+    .price-note {
+      font-size: 13.5px;
+      color: #15803d;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .offer-includes {
+      text-align: left;
+      max-width: 440px;
+      margin: 0 auto 24px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+    }
+    .payment-methods {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: #57534e;
+    }
+    .guarantee {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid #f5f5f4;
+      font-size: 13px;
+      color: #57534e;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+    details {
+      background: #ffffff;
+      border: 1px solid #fed7aa;
+      border-radius: 14px;
+      padding: 15px 18px;
+    }
+    summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+    }
+    details p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: #57534e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      font-size: 12px;
+      color: #78716c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="badge">🐾 Miniapp de consulta rápida para dueños de perros</div>
+      <h1>SEMÁFORO CANINO: <span>Deja de entrar en pánico</span> cuando tu perro come algo raro</h1>
+      <p class="hero-sub">
+        Identifica riesgos en 3 segundos, organiza los datos de la ingesta y sabe cuándo contactar al veterinario directo desde tu celular.
+      </p>
+
+      <!-- VIDEO REAL DE LA APP -->
+      <div class="phone-frame">
+        <video autoplay loop muted playsinline>
+          <source src="demo-app.mp4.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <a href="https://go.hotmart.com/W108649034Y" class="btn-cta btn-comprar">
+        Obtener acceso inmediato · $4.990
+      </a>
+      <div class="trust-micro">
+        🔒 Pago único seguro · Acceso instantáneo por correo · Sin suscripciones
+      </div>
+    </div>
+  </header>
+
+  <!-- CÓMO FUNCIONA EL SEMÁFORO -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Respuestas claras cuando cada minuto cuenta</h2>
+      <p class="section-desc">
+        En lugar de leer blogs largos y contradictorios a las 11 de la noche, escribe el alimento y obtén una guía inmediata:
+      </p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3><span class="dot dot-green"></span>Verde: Seguro</h3>
+          <p>Alimentos aptos, cómo prepararlos correctamente y en qué porción ofrecerlos sin riesgos.</p>
+        </div>
+        <div class="card">
+          <h3><span class="dot dot-yellow"></span>Amarillo: Precaución</h3>
+          <p>Ingredientes que requieren moderación, retiro de semillas/piel o vigilancia de síntomas leves.</p>
+        </div>
+        <div class="card">
+          <h3><span class="dot dot-red"></span>Rojo: Riesgo tóxico</h3>
+          <p>Alerta inmediata con señales de alarma y acceso directo al registro de ingestión para tu veterinario.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ TENERLA LISTA -->
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="problem-box">
+        <h2 class="section-title" style="margin-bottom: 18px;">¿Por qué tener Semáforo Canino en tu celular?</h2>
+        <ul class="check-list">
+          <li>
+            <span class="check-icon">✓</span>
+            <div><strong>Consulta en 3 segundos:</strong> Buscador directo por alimento con ficha clara de riesgo, síntomas y qué evitar hacer en casa.</div>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <div><strong>Botón "¿Ya lo comió?" con registro:</strong> Anota qué comió, cuánto y a qué hora para entregarle la información ordenada al veterinario.</div>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <div><strong>No ocupa espacio en tu teléfono:</strong> Funciona directo en el navegador de cualquier iPhone o Android y puedes guardarla como ícono en tu pantalla de inicio.</div>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <div><strong>Un solo pago para siempre:</strong> Pagas $4.990 CLP una única vez, sin cobros mensuales ni renovaciones.</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section id="oferta" class="offer-wrapper">
+    <div class="container">
+      <div class="offer-card">
+        <div class="offer-tag">Acceso de por vida</div>
+        <h2 class="section-title">Tu botiquín digital preventivo</h2>
+        <div class="price-old">Valor normal: $9.990 CLP</div>
+        <div class="price-main">$4.990 <small>CLP</small></div>
+        <div class="price-note">Pago único · Sin mensualidades</div>
+
+        <ul class="offer-includes">
+          <li>✅ Acceso ilimitado a la miniapp <strong>Semáforo Canino</strong></li>
+          <li>✅ Buscador rápido de alimentos y nivel de toxicidad</li>
+          <li>✅ Módulo <strong>Registro de Ingestión</strong> listo para emergencias</li>
+          <li>✅ Compatible con iPhone, Android y computador</li>
+        </ul>
+
+        <a href="https://go.hotmart.com/W108649034Y" class="btn-cta btn-comprar">
+          Descargar acceso ahora · $4.990
+        </a>
+
+        <div class="payment-methods">
+          Acepta tarjetas de <strong>débito (CuentaRUT Visa), crédito, MACH, Servipag y PayPal</strong> a través de Hotmart.
+        </div>
+
+        <div class="guarantee">
+          🛡️ <strong>Garantía de satisfacción de 7 días:</strong> Si la aplicación no te resulta útil, puedes solicitar el reembolso total directamente en Hotmart.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section style="padding-top: 0;">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom: 20px;">Preguntas frecuentes</h2>
+      <div class="faq-list">
+        <details>
+          <summary>¿Cómo recibo la app después de pagar?</summary>
+          <p>Apenas se confirma tu pago en Hotmart, recibes un correo electrónico con tu enlace de acceso inmediato. Solo lo abres en tu celular y queda lista para usar.</p>
+        </details>
+        <details>
+          <summary>¿Tengo que pagar todos los meses?</summary>
+          <p>No. Es un pago único de $4.990 CLP con acceso ilimitado.</p>
+        </details>
+        <details>
+          <summary>¿Reemplaza la atención de un veterinario?</summary>
+          <p>No. Semáforo Canino es una herramienta preventiva y de orientación rápida para actuar con calma y entregarle datos precisos al médico veterinario.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Semáforo Canino · Vientopuq · Herramienta de orientación preventiva, no reemplaza diagnóstico veterinario profesional.
+  </footer>
+
+  <!-- Rastreo de clics hacia Hotmart + paso de parámetros UTM/fbclid -->
+  <script>
+    document.querySelectorAll('.btn-comprar').forEach(function(btn) {
+      btn.addEventListener('click', function(e) {
+        if (typeof fbq === 'function') {
+          fbq('track', 'InitiateCheckout', { value: 4990, currency: 'CLP' });
+        }
+        var currentParams = window.location.search;
+        if (currentParams) {
+          var baseUrl = btn.getAttribute('href').split('?')[0];
+          btn.setAttribute('href', baseUrl + currentParams);
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
